@@ -7,7 +7,7 @@ Version:	0.3
 Release:	13
 License:	GPLv2+
 Group:		Graphics
-Url:		https://code.google.com/p/fbcat/
+Url:		https://jwilk.net/software/fbcat
 Source0:	http://fbcat.googlecode.com/files/%{name}-%{version}.tar.gz
 BuildRequires:	make
 BuildRequires:	docbook-style-xsl
